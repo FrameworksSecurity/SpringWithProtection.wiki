@@ -14,7 +14,7 @@ _In this section, you're going to learn how to protect a post-type application f
 
 `<script>alert('Hi, Lack of Security');</script>`
 
-_This script should execute a Pop-Up with the message "Hi, Lack of Security", which it's not going to happen because the application is protected_
+_This script should execute a Pop-Up with the message "Hi, Lack of Security", which it's not going to happen because the application is protected._
 
 <a href="https://ibb.co/YfTB7jF"><img src="https://i.ibb.co/c2XhcTS/xss1.jpg" alt="xss1" border="0"></a>
 
