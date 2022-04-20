@@ -50,7 +50,7 @@ _In the previous section, you added a post successfully but it's necessary to ch
 
 <a href="https://ibb.co/wSY1h0F"><img src="https://i.ibb.co/dP7y4Ww/ccc11.jpg" alt="ccc11" border="0"></a>
 
-_As you can see, the data was saved, which indicates you were able to send information through an external app besides the application's form, which means there's a CSRF vulnerability because you were not supposed to do it._
+**_Now you can see the data wasn't added from the external app, which indicates the application is protected against CSRF Attacks._**
 
 2. Go to http://127.0.0.1/phpmyadmin/ (If the session was closed by inactivity, just log in again by writing in username **_root_** and clicking on "Go").
 
@@ -62,10 +62,24 @@ _2c. Click on "**post.**"_
 
 <a href="https://imgbb.com/"><img src="https://i.ibb.co/MsBcBWg/springxssunpro3.png" alt="springxssunpro3" border="0"></a>
 
-<a href="https://ibb.co/GpDpN8P"><img src="https://i.ibb.co/yPCP7Zs/springcsrfunpro6.png" alt="springcsrfunpro6" border="0"></a>
+<a href="https://ibb.co/3CzCpvd"><img src="https://i.ibb.co/rwswx30/springcsrfpro2.png" alt="springcsrfpro2" border="0"></a>
 
-**_Now you can see the data added from the external app, which indicates there's a CSRF vulnerability._**
+**_With this project, you avoided that unknown or unauthorized programs could make a POST petition to the application._**
 
-## CSRF Vulnerability 
+## Applied Code to Protection
 
-Spring Boot doesn't use to come with automatical protection against CSRF attacks, so you need to install specialized libraries, add files, dependencies, etc... if you want to see the protection, go to [CSRF Protection Spring Boot](https://github.com/FrameworksSecurity/SpringWithProtection/wiki/CSRF)
+Spring doesn't come with automatic protection against CSRF, so we needed to add it by getting Maven Dependencies, specifying the CSRF protection manually, and putting them on the pom.xml file.
+
+<a href="https://ibb.co/BqqdSjk"><img src="https://i.ibb.co/Lnnb26K/springcsrfpro3.png" alt="springcsrfpro3" border="0"></a>
+
+Next, we created a class called WebMVCSecurity.java with a method named Configure.
+
+<a href="https://ibb.co/2n4wfpr"><img src="https://i.ibb.co/gjKGBc8/springcsrfpro4.png" alt="springcsrfpro4" border="0"></a>
+
+_Note: If any Spring project has already this class or method, to disable CSRF protection you just need to add: `http.csrf().disable`_
+
+<a href="https://ibb.co/HtjMfth"><img src="https://i.ibb.co/McmjxcB/springcsrfpro4-5.png" alt="springcsrfpro4-5" border="0"></a>
+
+Finally, we sent the CSRF token as a hidden parameter to the view
+
+<a href="https://ibb.co/XDn8yMN"><img src="https://i.ibb.co/ypzSh7G/springcsrfpro5.png" alt="springcsrfpro5" border="0"></a>
