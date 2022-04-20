@@ -40,15 +40,15 @@ _In the previous section, you added a post successfully but it's necessary to ch
 
 <a href="https://ibb.co/KV01qGH"><img src="https://i.ibb.co/ygf3yRJ/springcsrfunpro4.png" alt="springcsrfunpro4" border="0"></a>
 
-6. You'll see a status code **200:OK**, which means the HTTP request was accepted
+6. You'll see a status code **403:Forbidden**, which means the HTTP request was not accepted
 
-<a href="https://ibb.co/VxKf0KL"><img src="https://i.ibb.co/w7v5Zvd/springcsrfunpro5.png" alt="springcsrfunpro5" border="0"></a>
+<a href="https://ibb.co/bLK0kNt"><img src="https://i.ibb.co/2Pk9TcJ/springcsrfpro1.png" alt="springcsrfpro1" border="0"></a>
 
 ## Checking HTTP request
 
-1. After sending the request, go back to http://127.0.0.1:8000/posts. 
+1. After sending the request, go back to http://127.0.0.1:8080/posts. 
 
-<a href="https://ibb.co/KW8CR2H"><img src="https://i.ibb.co/2dpXmvB/pruebahacked.jpg" alt="pruebahacked" border="0"></a>
+<a href="https://ibb.co/wSY1h0F"><img src="https://i.ibb.co/dP7y4Ww/ccc11.jpg" alt="ccc11" border="0"></a>
 
 _As you can see, the data was saved, which indicates you were able to send information through an external app besides the application's form, which means there's a CSRF vulnerability because you were not supposed to do it._
 
