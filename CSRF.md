@@ -40,7 +40,7 @@ _In the previous section, you added a post successfully but it's necessary to ch
 
 <a href="https://ibb.co/KV01qGH"><img src="https://i.ibb.co/ygf3yRJ/springcsrfunpro4.png" alt="springcsrfunpro4" border="0"></a>
 
-6. You'll see a status code **403:Forbidden**, which means the HTTP request was not accepted
+6. You'll see a status code **403:Forbidden**, which means the HTTP request was not accepted.
 
 <a href="https://ibb.co/bLK0kNt"><img src="https://i.ibb.co/2Pk9TcJ/springcsrfpro1.png" alt="springcsrfpro1" border="0"></a>
 
@@ -76,10 +76,10 @@ Next, we created a class called WebMVCSecurity.java with a method named Configur
 
 <a href="https://ibb.co/2n4wfpr"><img src="https://i.ibb.co/gjKGBc8/springcsrfpro4.png" alt="springcsrfpro4" border="0"></a>
 
-_Note: If any Spring project has already this class or method, to disable CSRF protection you just need to add: `http.csrf().disable`_
+_Note: If any Spring project has already this class or method, to disable CSRF protection you just need to add: `http.csrf().disable`._
 
 <a href="https://ibb.co/HtjMfth"><img src="https://i.ibb.co/McmjxcB/springcsrfpro4-5.png" alt="springcsrfpro4-5" border="0"></a>
 
-Finally, we sent the CSRF token as a hidden parameter to the view
+Finally, we sent the CSRF token as a hidden parameter to the view.
 
 <a href="https://ibb.co/XDn8yMN"><img src="https://i.ibb.co/ypzSh7G/springcsrfpro5.png" alt="springcsrfpro5" border="0"></a>
