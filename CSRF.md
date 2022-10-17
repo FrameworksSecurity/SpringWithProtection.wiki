@@ -76,7 +76,7 @@ Next, we created a class called WebMVCSecurity.java with a method named Configur
 
 <a href="https://ibb.co/2n4wfpr"><img src="https://i.ibb.co/gjKGBc8/springcsrfpro4.png" alt="springcsrfpro4" border="0"></a>
 
-_Note: If any Spring project has already this class or method, to disable CSRF protection you just need to add: `http.csrf().disable()`._
+_Note: If any Spring project has already this class or method, to disable CSRF protection you just need to add: `.csrf().disable()`._
 
 <a href="https://ibb.co/HtjMfth"><img src="https://i.ibb.co/McmjxcB/springcsrfpro4-5.png" alt="springcsrfpro4-5" border="0"></a>
 
